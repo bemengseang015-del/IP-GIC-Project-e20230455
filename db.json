@@ -1,0 +1,85 @@
+{
+  "scholarships": [
+    {
+      "id": "1",
+      "title": "ITC Engineering Scholarship",
+      "provider": "Institute of Technology of Cambodia",
+      "description": "A mock scholarship for eligible engineering students.",
+      "destinationCountry": "Cambodia",
+      "degreeLevel": "Engineering",
+      "fundingType": "Full Scholarship",
+      "eligibilityRequirements": "Students who meet the academic requirements.",
+      "applicationDeadline": "2027-03-30",
+      "officialApplicationUrl": "https://example.com/itc-scholarship",
+      "lastVerifiedAt": "2026-11-28",
+      "isPublished": true,
+      "createdAt": "2026-11-28",
+      "updatedAt": "2026-11-28T19:23:47.308Z"
+    },
+    {
+      "id": "2",
+      "title": "MEXT Scholarship",
+      "provider": "Ministry of Education, Culture, Sports, Science and Technology (MEXT), Japan",
+      "description": "A Japanese government scholarship for international students pursuing undergraduate study in Japan.",
+      "destinationCountry": "Japan",
+      "degreeLevel": "Bachelor",
+      "fundingType": "Full Scholarship",
+      "eligibilityRequirements": "Applicants must meet academic and nationality requirements, and be within the age limit set by MEXT.",
+      "applicationDeadline": "2027-05-15",
+      "officialApplicationUrl": "https://example.com/mext-scholarship",
+      "lastVerifiedAt": null,
+      "isPublished": true,
+      "createdAt": "2026-11-28",
+      "updatedAt": "2026-11-28T19:23:52.991Z"
+    },
+    {
+      "id": "3",
+      "title": "Manaaki New Zealand Scholarship",
+      "provider": "New Zealand Ministry of Foreign Affairs and Trade (MFAT)",
+      "description": "A New Zealand Government scholarship for students from eligible developing countries to pursue postgraduate study in New Zealand.",
+      "destinationCountry": "New Zealand",
+      "degreeLevel": "Master",
+      "fundingType": "Full Scholarship",
+      "eligibilityRequirements": "Applicants must hold a relevant bachelor's degree, be a citizen of an eligible country, and meet English language and admission requirements.",
+      "applicationDeadline": "2027-08-01",
+      "officialApplicationUrl": "https://example.com/manaaki-scholarship",
+      "lastVerifiedAt": null,
+      "isPublished": true,
+      "createdAt": "2026-11-28",
+      "updatedAt": "2026-11-28T19:23:56.125Z"
+    },
+    {
+      "title": "Chevening Scholarship",
+      "provider": "UK Foreign, Commonwealth & Development Office (FCDO)",
+      "description": "A UK Government scholarship for future leaders to pursue a one-year master's degree at a UK university.",
+      "destinationCountry": "United Kingdom",
+      "degreeLevel": "Master",
+      "fundingType": "Full Scholarship",
+      "eligibilityRequirements": "Applicants must be citizens of an eligible country, hold an undergraduate degree, have at least two years of work experience, and meet English language requirements.",
+      "applicationDeadline": "2027-10-01",
+      "officialApplicationUrl": "https://example.com/chevening-scholarship",
+      "isPublished": true,
+      "createdAt": "2026-11-28T19:14:13.981Z",
+      "updatedAt": "2026-11-28T19:24:00.496Z",
+      "lastVerifiedAt": null,
+      "id": "4"
+    }
+  ],
+  "applications": [
+    {
+      "scholarshipId": "1",
+      "status": "Interested",
+      "notes": "",
+      "appliedAt": null,
+      "createdAt": "2026-11-28T19:25:10.831Z",
+      "id": "qkxX2isv_L8"
+    }
+  ],
+  "savedScholarships": [
+    {
+      "scholarshipId": "2",
+      "id": "tzdBmYVKbyA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
