@@ -220,6 +220,78 @@ This milestone focuses on the frontend prototype and mock REST API.
 
 ---
 
-**Project:** Aharupokar — Scholarship Discovery & Tracker\
-**Milestone:** M1 — Frontend Prototype\
-**Academic Year:** 2026–2027
+## 11. M2 — NestJS Backend API
+
+The M2 backend introduces a REST API built with NestJS to manage scholarship data.
+
+### Backend Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| NestJS | Backend framework |
+| TypeScript | Backend programming language |
+| class-validator | DTO validation |
+| class-transformer | Request data transformation |
+| Jest | Unit testing |
+
+### Backend Setup
+
+Open a separate terminal:
+
+```bash
+cd api
+npm install
+npm run start:dev
+```
+
+Backend URL:
+
+http://localhost:3000
+
+### Scholarship API Endpoints
+
+| Method | Endpoint | Description |
+|---|---|---|
+| POST | `/scholarships` | Create a scholarship |
+| GET | `/scholarships` | Get published scholarships |
+| GET | `/scholarships/:id` | Get a scholarship by ID |
+| PATCH | `/scholarships/:id` | Update a scholarship |
+| DELETE | `/scholarships/:id` | Delete a scholarship |
+
+### Validation and Error Handling
+
+- Uses DTOs to validate incoming scholarship data.
+- Validates required fields, string lengths, dates, and URLs.
+- Rejects unexpected properties using `forbidNonWhitelisted`.
+- Returns HTTP 400 for invalid request data.
+- Returns HTTP 404 when a scholarship does not exist.
+- Uses HTTP 201 for creation and HTTP 204 for deletion.
+
+### Backend Testing
+
+Run the backend unit tests:
+
+```bash
+cd api
+npm test -- --runInBand
+```
+
+Latest unit test result: 3 tests passed across 3 test suites.
+
+Build the backend:
+
+```bash
+npm run build
+```
+
+### Current Backend Storage
+
+Scholarship records are currently stored in an in-memory array.
+
+Data is temporary and will be lost when the backend process restarts. Database persistence has not yet been implemented.
+
+### Frontend and Backend Integration
+
+The Vue frontend currently uses JSON Server on port 3001. The NestJS backend runs separately on port 3000. Full frontend integration with NestJS is not yet completed.
+
+---
